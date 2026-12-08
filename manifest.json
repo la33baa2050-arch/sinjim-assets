@@ -4731,7 +4731,8 @@
   "photos/singers/singer_d086506277.webp": "photos/singers/singer_d086506277.webp",
   "photos/clips/singer_d086506277.jpg": "photos/clips/singer_d086506277.jpg",
   "photos/clips/song_new_9be527b3.jpg": "photos/clips/song_new_9be527b3.jpg",
-  "photos/clips/song_new_7a2ba62c.jpg": "photos/clips/song_new_7a2ba62c.jpg"
+  "photos/clips/song_new_7a2ba62c.jpg": "photos/clips/song_new_7a2ba62c.jpg",
+  "photos/clips/song_new_f167cc8d.jpg": "photos/clips/song_new_f167cc8d.jpg"
  },
  "songs": {
   "c14-000": "songs/c14-000.mp3",
@@ -5112,6 +5113,7 @@
   "song:new:c991a0df": "songs/song:new:c991a0df.mp3",
   "song:new:b1eea287": "songs/song:new:b1eea287.mp3",
   "song:new:9be527b3": "songs/song:new:9be527b3.mp3",
-  "song:new:7a2ba62c": "songs/song:new:7a2ba62c.mp3"
+  "song:new:7a2ba62c": "songs/song:new:7a2ba62c.mp3",
+  "song:new:f167cc8d": "songs/song:new:f167cc8d.mp3"
  }
 }
