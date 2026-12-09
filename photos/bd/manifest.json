@@ -102,5 +102,105 @@
   "author": "Bryan Berlin",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-129.jpg"
+ },
+ {
+  "file": "photos/bd/yr2026.webp",
+  "kind": "year",
+  "player": "Harry Kane",
+  "ar": "هاري كين",
+  "questions": [
+   "bd:winner:2026",
+   "bd:club:2026",
+   "bd:nat:2026"
+  ],
+  "wide": true,
+  "commons": "File:Harry Kane England v Ghana 23 June 2026-139.jpg",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-139.jpg",
+  "date": "2026-06-23 16:13:20"
+ },
+ {
+  "file": "photos/bd/yr2022.webp",
+  "kind": "year",
+  "player": "Karim Benzema",
+  "ar": "كريم بنزيما",
+  "questions": [
+   "bd:winner:2022",
+   "bd:club:2022",
+   "bd:nat:2022"
+  ],
+  "wide": false,
+  "commons": "File:Karim Benzema 2022 (cropped).jpg",
+  "author": "Fotografías Archimadrid.es",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_2022_(cropped).jpg",
+  "date": "2022-05-29"
+ },
+ {
+  "file": "photos/bd/yr2012.webp",
+  "kind": "year",
+  "player": "Lionel Messi",
+  "ar": "ليونيل ميسي",
+  "questions": [
+   "bd:winner:2012",
+   "bd:club:2012"
+  ],
+  "wide": false,
+  "commons": "File:Lionel Messi close-up.jpg",
+  "author": "Fanny Schertzer",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_close-up.jpg",
+  "date": "2012-12-23"
+ },
+ {
+  "file": "photos/bd/yr2011.webp",
+  "kind": "year",
+  "player": "Lionel Messi",
+  "ar": "ليونيل ميسي",
+  "questions": [
+   "bd:winner:2011",
+   "bd:club:2011"
+  ],
+  "wide": false,
+  "commons": "File:Lionel Messi Player of the Year 2011.jpg",
+  "author": "Christopher Johnson",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_Player_of_the_Year_2011.jpg",
+  "date": "2011-12-15 20:35:17"
+ },
+ {
+  "file": "photos/bd/yr2008.webp",
+  "kind": "year",
+  "player": "Cristiano Ronaldo",
+  "ar": "كريستيانو رونالدو",
+  "questions": [
+   "bd:winner:2008",
+   "bd:club:2008",
+   "bd:nat:2008"
+  ],
+  "wide": false,
+  "commons": "File:Cristiano Ronaldo of Manchester United, November 5, 2008.jpg",
+  "author": "Photo beople/gowestphoto/ Tsutomu Takasu]",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_of_Manchester_United,_November_5,_2008.jpg",
+  "date": "2008-11-05"
+ },
+ {
+  "file": "photos/bd/yr2007.webp",
+  "kind": "year",
+  "player": "Kaká",
+  "ar": "كاكا",
+  "questions": [
+   "bd:winner:2007",
+   "bd:club:2007",
+   "bd:nat:2007"
+  ],
+  "wide": false,
+  "commons": "File:Kaká.jpg",
+  "author": "Filipe Fortes",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kak%C3%A1.jpg",
+  "date": "2007-11-18 18:36:45"
  }
 ]
