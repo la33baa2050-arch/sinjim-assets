@@ -829,5 +829,80 @@
   "license": "CC BY 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Drogba_chelsea.jpg",
   "date": "2007-02-19 17:09"
+ },
+ {
+  "file": "photos/bd/wo2025.webp",
+  "kind": "year",
+  "player": "Aitana Bonmatí",
+  "ar": "أيتانا بونماتي",
+  "questions": [
+   "bd:women:2025"
+  ],
+  "wide": true,
+  "commons": "File:Aitana Bonmatí (2025).png",
+  "author": "Unknown authorUnknown author",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aitana_Bonmat%C3%AD_(2025).png",
+  "date": "2025"
+ },
+ {
+  "file": "photos/bd/wo2024.webp",
+  "kind": "year",
+  "player": "Aitana Bonmatí",
+  "ar": "أيتانا بونماتي",
+  "questions": [
+   "bd:women:2024"
+  ],
+  "wide": false,
+  "commons": "File:25th Laureus World Sports Awards - Red Carpet - Aitana Bonmatí - 240422 193345-2.jpg",
+  "author": "Barcex",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Aitana_Bonmat%C3%AD_-_240422_193345-2.jpg",
+  "date": "2024-04-22 19:33:45"
+ },
+ {
+  "file": "photos/bd/wo2019.webp",
+  "kind": "year",
+  "player": "Megan Rapinoe",
+  "ar": "ميغان رابينو",
+  "questions": [
+   "bd:women:2019"
+  ],
+  "wide": true,
+  "commons": "File:Megan Rapinoe 2019 Tour.jpg",
+  "author": "Lorie Shaull",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_2019_Tour.jpg",
+  "date": "2019-09-03"
+ },
+ {
+  "file": "photos/bd/ws2022.webp",
+  "kind": "year",
+  "player": "Beth Mead",
+  "ar": "بيث ميد",
+  "questions": [
+   "bd:womensecond:2022"
+  ],
+  "wide": true,
+  "commons": "File:Beth Mead Eng Women 0 Czech Rep 0 11 10 2022-1094 (52427106013).jpg",
+  "author": "James Boyes from UK",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beth_Mead_Eng_Women_0_Czech_Rep_0_11_10_2022-1094_(52427106013).jpg",
+  "date": "2022-10-11 21:37"
+ },
+ {
+  "file": "photos/bd/ws2019.webp",
+  "kind": "year",
+  "player": "Lucy Bronze",
+  "ar": "لوسي برونز",
+  "questions": [
+   "bd:womensecond:2019"
+  ],
+  "wide": true,
+  "commons": "File:England vs Brazil 2019 SheBelieves Cup Bronze 2.jpeg",
+  "author": "Kriss",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:England_vs_Brazil_2019_SheBelieves_Cup_Bronze_2.jpeg",
+  "date": "2019-02-27 17:21"
  }
 ]
