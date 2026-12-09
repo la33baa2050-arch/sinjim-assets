@@ -202,5 +202,38 @@
   "license": "CC BY-SA 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Kak%C3%A1.jpg",
   "date": "2007-11-18 18:36:45"
+ },
+ {
+  "file": "photos/bd/yr2004.webp",
+  "kind": "year",
+  "player": "Andriy Shevchenko",
+  "ar": "أندري شيفتشينكو",
+  "questions": [
+   "bd:winner:2004",
+   "bd:club:2004",
+   "bd:nat:2004"
+  ],
+  "wide": false,
+  "commons": "File:Andriy Shevchenko - 2004 - AC Milan (3).jpg",
+  "author": "Original:  Anastasiya Fedorenko / Derivative work:  Danyele",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andriy_Shevchenko_-_2004_-_AC_Milan_(3).jpg",
+  "date": "14 September 2004"
+ },
+ {
+  "file": "photos/bd/yr2002.webp",
+  "kind": "year",
+  "player": "Ronaldo",
+  "ar": "رونالدو",
+  "questions": [
+   "bd:winner:2002",
+   "bd:club:2002"
+  ],
+  "wide": false,
+  "commons": "File:Ronaldo 2002 cropped.jpg",
+  "author": "Milly barzellai",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ronaldo_2002_cropped.jpg",
+  "date": "Taken on 30 June 2002"
  }
 ]
