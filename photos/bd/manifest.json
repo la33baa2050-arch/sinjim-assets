@@ -1,0 +1,106 @@
+[
+ {
+  "file": "photos/bd/cer1961.webp",
+  "kind": "ceremony",
+  "player": "Omar Sívori",
+  "ar": "عمر سيفوري",
+  "questions": [
+   "bd:winner:1961",
+   "bd:club:1961"
+  ],
+  "wide": false,
+  "commons": "File:Juventus FC - Omar Sívori - Ballon d'Or 1961.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_Omar_S%C3%ADvori_-_Ballon_d%27Or_1961.jpg"
+ },
+ {
+  "file": "photos/bd/cer1969.webp",
+  "kind": "ceremony",
+  "player": "Gianni Rivera",
+  "ar": "جاني ريفيرا",
+  "questions": [
+   "bd:winner:1969",
+   "bd:club:1969",
+   "bd:nat:1969"
+  ],
+  "wide": false,
+  "commons": "File:Gianni Rivera (Milan AC) - Ballon d'Or 1969.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Gianni_Rivera_(Milan_AC)_-_Ballon_d%27Or_1969.jpg"
+ },
+ {
+  "file": "photos/bd/cer1971.webp",
+  "kind": "ceremony",
+  "player": "Johan Cruijff",
+  "ar": "يوهان كرويف",
+  "questions": [
+   "bd:winner:1971",
+   "bd:club:1971",
+   "bd:nat:1971"
+  ],
+  "wide": true,
+  "commons": "File:Johan Cruijff krijgt in Amstelveen Ballon dor (onderscheiding voor Europees vo, Bestanddeelnr 925-5239.jpg",
+  "author": "Bert Verhoeff for Anefo",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_krijgt_in_Amstelveen_Ballon_dor_(onderscheiding_voor_Europees_vo,_Bestanddeelnr_925-5239.jpg"
+ },
+ {
+  "file": "photos/bd/cer2014.webp",
+  "kind": "ceremony",
+  "player": "Cristiano Ronaldo",
+  "ar": "كريستيانو رونالدو",
+  "questions": [
+   "bd:winner:2014",
+   "bd:club:2014"
+  ],
+  "wide": false,
+  "commons": "File:C. Ronaldo - Ballon d'Or 2014.jpg",
+  "author": "Anish Morarji from St Albans, England",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:C._Ronaldo_-_Ballon_d%27Or_2014.jpg"
+ },
+ {
+  "file": "photos/bd/yr2026mbappe.webp",
+  "kind": "year",
+  "player": "Kylian Mbappé",
+  "ar": "كيليان مبابي",
+  "questions": [
+   "bd:second:2026"
+  ],
+  "wide": false,
+  "commons": "File:Kylian Mbappé against Málaga, match valid for the third round of La Liga on August 30, 2026.png",
+  "author": "Jester77aa08",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_against_M%C3%A1laga,_match_valid_for_the_third_round_of_La_Liga_on_August_30,_2026.png"
+ },
+ {
+  "file": "photos/bd/yr2025yamal.webp",
+  "kind": "year",
+  "player": "Lamine Yamal",
+  "ar": "لامين جمال",
+  "questions": [
+   "bd:second:2025"
+  ],
+  "wide": false,
+  "commons": "File:Lamine Yamal in 2025.jpg",
+  "author": "Biso",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg"
+ },
+ {
+  "file": "photos/bd/yr2026yamal.webp",
+  "kind": "year",
+  "player": "Lamine Yamal",
+  "ar": "لامين جمال",
+  "questions": [
+   "bd:third:2026"
+  ],
+  "wide": true,
+  "commons": "File:Lamine Yamal Alexis Mac Allister Argentina v Spain 19 July 2026-129.jpg",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-129.jpg"
+ }
+]
