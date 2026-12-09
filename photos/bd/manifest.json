@@ -970,5 +970,52 @@
   "license": "CC BY-SA 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Zidane_(32090133204).jpg",
   "date": "1998-07-01 00:00"
+ },
+ {
+  "file": "photos/bd/wi2006.webp",
+  "kind": "year",
+  "player": "Fabio Cannavaro",
+  "ar": "فابيو كانافارو",
+  "questions": [
+   "bd:winner:2006",
+   "bd:club:2006",
+   "bd:nat:2006"
+  ],
+  "wide": true,
+  "commons": "File:Italy 2006 FIFA World Cup Champion - Melandri, Napolitano, Cannavaro and Lippi.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Attribution",
+  "source": "https://commons.wikimedia.org/wiki/File:Italy_2006_FIFA_World_Cup_Champion_-_Melandri,_Napolitano,_Cannavaro_and_Lippi.jpg",
+  "date": "10.07.2006"
+ },
+ {
+  "file": "photos/bd/se1977.webp",
+  "kind": "year",
+  "player": "Kevin Keegan",
+  "ar": "كيفن كيغان",
+  "questions": [
+   "bd:second:1977"
+  ],
+  "wide": false,
+  "commons": "File:FC Zürich against Liverpool - Kevin Keegan (cropped).jpg",
+  "author": "ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Comet Photo AG (Zürich) / Com_LC1432-000-012 / CC BY-SA 4.0",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_(cropped).jpg",
+  "date": "1977-04-06"
+ },
+ {
+  "file": "photos/bd/se1975.webp",
+  "kind": "year",
+  "player": "Franz Beckenbauer",
+  "ar": "فرانز بكنباور",
+  "questions": [
+   "bd:second:1975"
+  ],
+  "wide": false,
+  "commons": "File:Franz Beckenbauer (1975).jpg",
+  "author": "Panini Group",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_(1975).jpg",
+  "date": "between circa 1975 and circa 1976<div style=\"display: none;\">date QS:P,+1975-00-00T00:00:00Z/8,P1319,+1975-00-00T00:00:00Z/9,P1326,+1976-00-00T00:00:00Z/9,P1480,Q5727902</div>"
  }
 ]
