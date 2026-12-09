@@ -709,5 +709,125 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Ronaldinho.jpg",
   "date": "2004-10-03"
+ },
+ {
+  "file": "photos/bd/r4_2021.webp",
+  "kind": "year",
+  "player": "Karim Benzema",
+  "ar": "كريم بنزيما",
+  "questions": [
+   "bd:rank4:2021"
+  ],
+  "wide": true,
+  "commons": "File:Karim Benzema during an interview in 2021.jpg",
+  "author": "Real Madrid YouTube channel",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_during_an_interview_in_2021.jpg",
+  "date": "2021-10-24"
+ },
+ {
+  "file": "photos/bd/r4_2018.webp",
+  "kind": "year",
+  "player": "Kylian Mbappé",
+  "ar": "كيليان مبابي",
+  "questions": [
+   "bd:rank4:2018"
+  ],
+  "wide": true,
+  "commons": "File:Kylian Mbappé with the 2018 Soccer World Cup trophy.jpg",
+  "author": "Эдгар Брещанов",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_with_the_2018_Soccer_World_Cup_trophy.jpg",
+  "date": "2018-07-15"
+ },
+ {
+  "file": "photos/bd/r4_2013.webp",
+  "kind": "year",
+  "player": "Zlatan Ibrahimović",
+  "ar": "زلاتان إبراهيموفيتش",
+  "questions": [
+   "bd:rank4:2013"
+  ],
+  "wide": false,
+  "commons": "File:Zlatan Ibrahimović-13.jpg",
+  "author": "Frankie Fouganthin",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87-13.jpg",
+  "date": "2013-03-21 13:09:41"
+ },
+ {
+  "file": "photos/bd/r4_2012.webp",
+  "kind": "year",
+  "player": "Xavi Hernández",
+  "ar": "تشافي",
+  "questions": [
+   "bd:rank4:2012"
+  ],
+  "wide": false,
+  "commons": "File:2012 2013 - 06 Xavi Hernández.jpg",
+  "author": "Castroquini",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2012_2013_-_06_Xavi_Hern%C3%A1ndez.jpg",
+  "date": "2012-11-03 19:31:49"
+ },
+ {
+  "file": "photos/bd/r4_2011.webp",
+  "kind": "year",
+  "player": "Andrés Iniesta",
+  "ar": "أندريس إنييستا",
+  "questions": [
+   "bd:rank4:2011"
+  ],
+  "wide": false,
+  "commons": "File:Andrés Iniesta 2011.jpg",
+  "author": "Christopher Johnson",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_2011.jpg",
+  "date": "2011-12-18"
+ },
+ {
+  "file": "photos/bd/r4_2009.webp",
+  "kind": "year",
+  "player": "Andrés Iniesta",
+  "ar": "أندريس إنييستا",
+  "questions": [
+   "bd:rank4:2009"
+  ],
+  "wide": true,
+  "commons": "File:Andres Iniesta Rubin Kazan.jpg",
+  "author": "Якушкин Иван",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andres_Iniesta_Rubin_Kazan.jpg",
+  "date": "2009-05-11"
+ },
+ {
+  "file": "photos/bd/r4_2008.webp",
+  "kind": "year",
+  "player": "Iker Casillas",
+  "ar": "إيكر كاسياس",
+  "questions": [
+   "bd:rank4:2008"
+  ],
+  "wide": true,
+  "commons": "File:Iker Casillas Eurocopa.jpg",
+  "author": "Miguel López from Madrid, España",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Iker_Casillas_Eurocopa.jpg",
+  "date": "2008-06-14 16:19"
+ },
+ {
+  "file": "photos/bd/r4_2007.webp",
+  "kind": "year",
+  "player": "Didier Drogba",
+  "ar": "ديدييه دروغبا",
+  "questions": [
+   "bd:rank4:2007"
+  ],
+  "wide": false,
+  "commons": "File:Drogba chelsea.jpg",
+  "author": "Mark Freeman from Hornchurch, UK",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Drogba_chelsea.jpg",
+  "date": "2007-02-19 17:09"
  }
 ]
