@@ -4734,7 +4734,10 @@
   "photos/clips/song_new_7a2ba62c.jpg": "photos/clips/song_new_7a2ba62c.jpg",
   "photos/clips/song_new_f167cc8d.jpg": "photos/clips/song_new_f167cc8d.jpg",
   "photos/clips/song_new_632d3dd1.jpg": "photos/clips/song_new_632d3dd1.jpg",
-  "photos/clips/song_new_e33e28d5.jpg": "photos/clips/song_new_e33e28d5.jpg"
+  "photos/clips/song_new_e33e28d5.jpg": "photos/clips/song_new_e33e28d5.jpg",
+  "photos/clips/song_new_ba083d78.jpg": "photos/clips/song_new_ba083d78.jpg",
+  "photos/clips/song_new_e87e7290.jpg": "photos/clips/song_new_e87e7290.jpg",
+  "photos/clips/song_new_b607ab69.jpg": "photos/clips/song_new_b607ab69.jpg"
  },
  "songs": {
   "c14-000": "songs/c14-000.mp3",
@@ -5118,6 +5121,9 @@
   "song:new:7a2ba62c": "songs/song:new:7a2ba62c.mp3",
   "song:new:f167cc8d": "songs/song:new:f167cc8d.mp3",
   "song:new:632d3dd1": "songs/song:new:632d3dd1.mp3",
-  "song:new:e33e28d5": "songs/song:new:e33e28d5.mp3"
+  "song:new:e33e28d5": "songs/song:new:e33e28d5.mp3",
+  "song:new:ba083d78": "songs/song:new:ba083d78.mp3",
+  "song:new:e87e7290": "songs/song:new:e87e7290.mp3",
+  "song:new:b607ab69": "songs/song:new:b607ab69.mp3"
  }
 }
