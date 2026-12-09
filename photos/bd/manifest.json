@@ -409,5 +409,95 @@
   "license": "CC BY 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Messi_%26_Murtaza.jpg",
   "date": "2016-12-13"
+ },
+ {
+  "file": "photos/bd/se2015.webp",
+  "kind": "year",
+  "player": "Cristiano Ronaldo",
+  "ar": "كريستيانو رونالدو",
+  "questions": [
+   "bd:second:2015"
+  ],
+  "wide": true,
+  "commons": "File:Cristiano Ronaldo (35480124482).jpg",
+  "author": "Oleg Dubyna from Poltava, Ukraine",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_(35480124482).jpg",
+  "date": "2015-11-25 23:12"
+ },
+ {
+  "file": "photos/bd/se2013.webp",
+  "kind": "year",
+  "player": "Lionel Messi",
+  "ar": "ليونيل ميسي",
+  "questions": [
+   "bd:second:2013"
+  ],
+  "wide": true,
+  "commons": "File:Messi 2013.jpg",
+  "author": "Embajada de EEUU en la Argentina",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Messi_2013.jpg",
+  "date": "2013-09-06"
+ },
+ {
+  "file": "photos/bd/se2012.webp",
+  "kind": "year",
+  "player": "Cristiano Ronaldo",
+  "ar": "كريستيانو رونالدو",
+  "questions": [
+   "bd:second:2012"
+  ],
+  "wide": false,
+  "commons": "File:Cristiano Ronaldo Euro 2012.jpg",
+  "author": "Roger Gorączniak",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Euro_2012.jpg",
+  "date": "2012-06-24"
+ },
+ {
+  "file": "photos/bd/se2011.webp",
+  "kind": "year",
+  "player": "Cristiano Ronaldo",
+  "ar": "كريستيانو رونالدو",
+  "questions": [
+   "bd:second:2011"
+  ],
+  "wide": true,
+  "commons": "File:Argentine - Portugal - Cristiano Ronaldo.jpg",
+  "author": "Ludovic Péron",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg",
+  "date": "2011-02-09 23:16:24"
+ },
+ {
+  "file": "photos/bd/se2008.webp",
+  "kind": "year",
+  "player": "Lionel Messi",
+  "ar": "ليونيل ميسي",
+  "questions": [
+   "bd:second:2008"
+  ],
+  "wide": true,
+  "commons": "File:Messi olympics-soccer-7(Cropped) (0-00-00-00).jpg",
+  "author": "originally posted to Flickr as olympics-soccer-7",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Messi_olympics-soccer-7(Cropped)_(0-00-00-00).jpg",
+  "date": "2008-08-19"
+ },
+ {
+  "file": "photos/bd/se2006.webp",
+  "kind": "year",
+  "player": "Gianluigi Buffon",
+  "ar": "جانلويجي بوفون",
+  "questions": [
+   "bd:second:2006"
+  ],
+  "wide": true,
+  "commons": "File:2006 FIFA World Cup - Italy - Buffon, Materazzi and Perrotta.jpg",
+  "author": "Olaf Nordwich",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2006_FIFA_World_Cup_-_Italy_-_Buffon,_Materazzi_and_Perrotta.jpg",
+  "date": "2006-08-02 06:33"
  }
 ]
