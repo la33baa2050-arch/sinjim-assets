@@ -235,5 +235,179 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Ronaldo_2002_cropped.jpg",
   "date": "Taken on 30 June 2002"
+ },
+ {
+  "file": "photos/bd/yr1985.webp",
+  "kind": "year",
+  "player": "Michel Platini",
+  "ar": "ميشيل بلاتيني",
+  "questions": [
+   "bd:winner:1985",
+   "bd:club:1985"
+  ],
+  "wide": false,
+  "commons": "File:Platini ElGráfico.jpg",
+  "author": "Caio Brandão Costa and unknow",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Platini_ElGr%C3%A1fico.jpg",
+  "date": "1985"
+ },
+ {
+  "file": "photos/bd/yr1981.webp",
+  "kind": "year",
+  "player": "Karl-Heinz Rummenigge",
+  "ar": "كارل-هاينتس رومنيغه",
+  "questions": [
+   "bd:winner:1981",
+   "bd:club:1981"
+  ],
+  "wide": true,
+  "commons": "File:Rummenigge maradona.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rummenigge_maradona.jpg",
+  "date": "1981"
+ },
+ {
+  "file": "photos/bd/yr1972.webp",
+  "kind": "year",
+  "player": "Franz Beckenbauer",
+  "ar": "فرانز بكنباور",
+  "questions": [
+   "bd:winner:1972",
+   "bd:club:1972",
+   "bd:nat:1972"
+  ],
+  "wide": false,
+  "commons": "File:Franz Beckenbauer 1972.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_1972.jpg",
+  "date": "1972-03-08"
+ },
+ {
+  "file": "photos/bd/yr1970.webp",
+  "kind": "year",
+  "player": "Gerd Müller",
+  "ar": "غيرد مولر",
+  "questions": [
+   "bd:winner:1970",
+   "bd:club:1970",
+   "bd:nat:1970"
+  ],
+  "wide": false,
+  "commons": "File:Gerd Müller México 70.png",
+  "author": "Panini",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Gerd_M%C3%BCller_M%C3%A9xico_70.png",
+  "date": "1970"
+ },
+ {
+  "file": "photos/bd/wi1962.webp",
+  "kind": "year",
+  "player": "Josef Masopust",
+  "ar": "يوسيف ماسوبست",
+  "questions": [
+   "bd:winner:1962",
+   "bd:club:1962",
+   "bd:nat:1962"
+  ],
+  "wide": false,
+  "commons": "File:Josef Masopust 1962.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "CC BY-SA 3.0 nl",
+  "source": "https://commons.wikimedia.org/wiki/File:Josef_Masopust_1962.jpg",
+  "date": "1962"
+ },
+ {
+  "file": "photos/bd/wi1959.webp",
+  "kind": "year",
+  "player": "Alfredo Di Stéfano",
+  "ar": "ألفريدو دي ستيفانو",
+  "questions": [
+   "bd:winner:1959",
+   "bd:club:1959"
+  ],
+  "wide": false,
+  "commons": "File:Alfredo Di Stéfano with Spain Team in Rome, 1959.jpg",
+  "author": "Cordon Press",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Alfredo_Di_St%C3%A9fano_with_Spain_Team_in_Rome,_1959.jpg",
+  "date": "1959-02-28"
+ },
+ {
+  "file": "photos/bd/se2023.webp",
+  "kind": "year",
+  "player": "Erling Haaland",
+  "ar": "إيرلينغ هالاند",
+  "questions": [
+   "bd:second:2023"
+  ],
+  "wide": false,
+  "commons": "File:Erling Haaland 2023 (cropped).jpg",
+  "author": "Jacek Stanislawek",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_2023_(cropped).jpg",
+  "date": "2023-02-22 22:20:03"
+ },
+ {
+  "file": "photos/bd/se2022.webp",
+  "kind": "year",
+  "player": "Sadio Mané",
+  "ar": "ساديو ماني",
+  "questions": [
+   "bd:second:2022"
+  ],
+  "wide": false,
+  "commons": "File:2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3417 by Stepro (Sadio Mané).jpg",
+  "author": "Derivative work:  MajorPrince",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3417_by_Stepro_(Sadio_Man%C3%A9).jpg",
+  "date": "2022-07-30"
+ },
+ {
+  "file": "photos/bd/se2019.webp",
+  "kind": "year",
+  "player": "Virgil van Dijk",
+  "ar": "فيرجيل فان دايك",
+  "questions": [
+   "bd:second:2019"
+  ],
+  "wide": false,
+  "commons": "File:Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 05 (Virgil Van Dijk).jpg",
+  "author": "Mehdi Bolourian",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_05_(Virgil_Van_Dijk).jpg",
+  "date": "2019-08-14"
+ },
+ {
+  "file": "photos/bd/se2018.webp",
+  "kind": "year",
+  "player": "Cristiano Ronaldo",
+  "ar": "كريستيانو رونالدو",
+  "questions": [
+   "bd:second:2018"
+  ],
+  "wide": false,
+  "commons": "File:Ronaldo in 2018.jpg",
+  "author": "Антон Зайцев",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ronaldo_in_2018.jpg",
+  "date": "2018-05-27 01:55:04"
+ },
+ {
+  "file": "photos/bd/se2016.webp",
+  "kind": "year",
+  "player": "Lionel Messi",
+  "ar": "ليونيل ميسي",
+  "questions": [
+   "bd:second:2016"
+  ],
+  "wide": false,
+  "commons": "File:Messi & Murtaza.jpg",
+  "author": "Save the Dream",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Messi_%26_Murtaza.jpg",
+  "date": "2016-12-13"
  }
 ]
