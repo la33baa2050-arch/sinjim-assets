@@ -904,5 +904,71 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:England_vs_Brazil_2019_SheBelieves_Cup_Bronze_2.jpeg",
   "date": "2019-02-27 17:21"
+ },
+ {
+  "file": "photos/bd/wy2021.webp",
+  "kind": "year",
+  "player": "Lionel Messi",
+  "ar": "ليونيل ميسي",
+  "questions": [
+   "bd:winner:2021",
+   "bd:club:2021"
+  ],
+  "wide": false,
+  "commons": "File:Mbappe Messi Neymar (cropped).jpg",
+  "author": "Bigmatbasket",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mbappe_Messi_Neymar_(cropped).jpg",
+  "date": "2021-10-24 21:50:30"
+ },
+ {
+  "file": "photos/bd/wy2018.webp",
+  "kind": "year",
+  "player": "Luka Modrić",
+  "ar": "لوكا مودريتش",
+  "questions": [
+   "bd:winner:2018",
+   "bd:club:2018",
+   "bd:nat:2018"
+  ],
+  "wide": true,
+  "commons": "File:Luka Modrić meets Kolinda Grabar-Kitarović after the 2018 FIFA World Cup Final (1).jpg",
+  "author": "Russian Presidential Press and Information Office",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Luka_Modri%C4%87_meets_Kolinda_Grabar-Kitarovi%C4%87_after_the_2018_FIFA_World_Cup_Final_(1).jpg",
+  "date": "2018-07-15"
+ },
+ {
+  "file": "photos/bd/wy2017.webp",
+  "kind": "year",
+  "player": "Cristiano Ronaldo",
+  "ar": "كريستيانو رونالدو",
+  "questions": [
+   "bd:winner:2017",
+   "bd:club:2017"
+  ],
+  "wide": true,
+  "commons": "File:New Zealand-Portugal (13).jpg",
+  "author": "Кирилл Венедиктов",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Zealand-Portugal_(13).jpg",
+  "date": "2017-06-24"
+ },
+ {
+  "file": "photos/bd/wy1998.webp",
+  "kind": "year",
+  "player": "Zinedine Zidane",
+  "ar": "زين الدين زيدان",
+  "questions": [
+   "bd:winner:1998",
+   "bd:club:1998",
+   "bd:nat:1998"
+  ],
+  "wide": false,
+  "commons": "File:Zidane (32090133204).jpg",
+  "author": "Philippe Roos from Strasbourg",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zidane_(32090133204).jpg",
+  "date": "1998-07-01 00:00"
  }
 ]
