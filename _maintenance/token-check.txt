@@ -1,3 +1,1 @@
-Sin Gim assets repo: upload credential check
-Date: 2027-01-01 (Africa/Cairo)
-Purpose: confirms the renewed fine-grained token can write to this repo (Contents: read and write, scoped to la33baa2050-arch/sinjim-assets).
+Verified current Sin Gim asset-upload token after cleanup, 2027-01-01.
